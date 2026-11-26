@@ -1,10 +1,10 @@
 # Training guide website
 
-`docs/index.html` is a dependency-free, static participant guide for the Codex onboarding session.
+`docs/Startguide.html` is a dependency-free, static participant guide for the Codex onboarding session.
 
 ## Local preview
 
-Open `docs/index.html` in a browser, or serve the repository with any static web server.
+Open `docs/Startguide.html` in a browser, or serve the repository with any static web server.
 
 ## GitHub Pages
 
