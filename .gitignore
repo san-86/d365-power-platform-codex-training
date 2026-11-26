@@ -3,3 +3,6 @@
 Thumbs.db
 *.tmp
 *.bak
+
+# Trainer-only material must remain local and is never published.
+facilitator/
